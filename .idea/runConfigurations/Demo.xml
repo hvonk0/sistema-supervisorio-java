@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Main (demonstração)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="supervisorio.Main" />
+    <module name="sistema-supervisorio" />
+    <option name="PROGRAM_PARAMETERS" value="--demo" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>

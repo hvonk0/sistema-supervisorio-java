@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Main (interativo)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="supervisorio.Main" />
+    <module name="sistema-supervisorio" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>
